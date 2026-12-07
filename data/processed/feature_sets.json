@@ -1,0 +1,34 @@
+{
+  "A_time_place": [
+    "district",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "dayofweek",
+    "is_weekend"
+  ],
+  "B_plus_impact": [
+    "district",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "dayofweek",
+    "is_weekend",
+    "log_subs",
+    "log_load",
+    "load_missing"
+  ],
+  "C_plus_diagnosis": [
+    "district",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "dayofweek",
+    "is_weekend",
+    "log_subs",
+    "log_load",
+    "load_missing",
+    "cause_grp",
+    "equipment_grp"
+  ]
+}
